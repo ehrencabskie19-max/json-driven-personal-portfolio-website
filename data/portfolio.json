@@ -1,0 +1,64 @@
+{
+  "personalInfo": {
+    "fullName": "Ehren A. Cabodbod",
+    "title": "IT Student and Aspiring Web Developer",
+    "tagline": "I build clear, accessible websites with HTML, CSS, and JavaScript.",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Portrait placeholder showing the initials EC",
+    "ctaText": "See my projects",
+    "ctaLink": "#projects",
+    "email": "ehren.cabodbod@csu.edu.ph",
+    "emailLogo": "images/gmail-logo.png",
+    "about": {
+      "intro": "I am an Information Technology student who enjoys turning ideas into working websites. I like understanding how a page is built from the data underneath it.",
+      "background": "My coursework in IT 110 introduced me to semantic HTML, responsive CSS, and JavaScript that loads data from JSON. This portfolio is built that way: every section you see is rendered from a single data file.",
+      "interests": ["Web development", "User interface design", "Open-source learning", "Problem solving"],
+      "goals": "I want to grow into a front-end developer who writes clean, accessible code and ships projects that people can use."
+    }
+  },
+  "socialLinks": [
+    { "name": "GitHub", "url": "https://github.com/ehrencabskie19-max", "logo": "images/github-logo.png" },
+    { "name": "Facebook", "url": "https://www.facebook.com/xayhassaikai19", "logo": "images/facebook-logo.png" }
+  ],
+  "skills": [
+    { "category": "Front-end", "items": ["HTML5", "CSS3", "JavaScript", "Responsive design"] },
+    { "category": "Data and tools", "items": ["JSON", "Git", "GitHub", "GitHub Pages"] },
+    { "category": "Professional", "items": ["Problem solving", "Teamwork", "Time management", "Communication"] }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "logo": "images/school-logo.png",
+      "logoAlt": "Caraga State University seal",
+      "program": "Bachelor of Science in Information Technology",
+      "years": "BSIT 3rd Year",
+      "description": "Studying web development, programming fundamentals, and information systems. Currently completing IT 110."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Calculator",
+      "description": "A simple, responsive calculator built with HTML, CSS, and JavaScript. It performs basic arithmetic operations and demonstrates DOM manipulation and event handling.",
+      "image": "images/project.png",
+      "imageAlt": "Illustration of a browser window with content cards",
+      "technologies": ["HTML5", "CSS3", "JavaScript"],
+      "link": "https://github.com/ehrencabskie19-max/Calculator.git"
+    },
+    {
+      "title": "Student-Records-Viewer",
+      "description": "A responsive web application for searching, sorting, filtering, and paginating a JSON-based student records dataset. It demonstrates dynamic data rendering and user interaction.",
+      "image": "images/project2.png",
+      "imageAlt": "Illustration of a checklist with completed items",
+      "technologies": ["HTML5", "CSS3", "JavaScript"],
+      "link": "https://github.com/ehrencabskie19-max/Student-Records-Viewer.git"
+    },
+    {
+      "title": "Responsive Landing Page",
+      "description": "A class exercise in layout: a one-page design built with Flexbox and Grid that adapts from mobile to desktop screens.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Illustration of a page layout resizing across three screen sizes",
+      "technologies": ["HTML5", "CSS3"],
+      "link": "https://github.com/your-username/responsive-landing-page"
+    }
+  ]
+}
