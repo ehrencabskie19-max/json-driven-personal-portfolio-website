@@ -53,12 +53,12 @@
       "link": "https://github.com/ehrencabskie19-max/Student-Records-Viewer.git"
     },
     {
-      "title": "Responsive Landing Page",
-      "description": "A class exercise in layout: a one-page design built with Flexbox and Grid that adapts from mobile to desktop screens.",
-      "image": "images/project3.jpg",
+      "title": "REAL-ESTATE-WEBSITE",
+      "description": "A responsive landing page for a real estate business, showcasing property listings and contact information. It demonstrates layout design, media queries, and accessibility best practices.",
+      "image": "images/project3.png",
       "imageAlt": "Illustration of a page layout resizing across three screen sizes",
-      "technologies": ["HTML5", "CSS3"],
-      "link": "https://github.com/your-username/responsive-landing-page"
+      "technologies": [" Nuxt 3 + Vue 3", "Tailwind CSS", "JavaScript"],
+      "link": "https://github.com/ehrencabskie19-max/ITE-18-REAL-ESTATE-WEB.git"
     }
   ]
 }
