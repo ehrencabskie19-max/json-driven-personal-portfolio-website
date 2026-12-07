@@ -19,8 +19,12 @@ a{color:var(--accent)}
 .muted{color:var(--muted)}
 
 .site-header{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:1rem;padding:.75rem 5vw;background:var(--bg);border-bottom:1px solid var(--line)}
-.brand{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:.9rem;text-decoration:none;color:var(--ink);margin-right:auto}
+.brand{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:.9rem;margin-right:auto}
+.brand-name{color:var(--ink);text-decoration:none}
+.brand-avatar-button{display:grid;place-items:center;flex:none;width:38px;height:38px;padding:0;border:0;border-radius:50%;background:transparent;cursor:zoom-in}
 .brand-avatar{width:38px;height:38px;aspect-ratio:1;object-fit:cover;border-radius:50%;border:2px solid var(--mark)}
+.brand-avatar-button:hover .brand-avatar{transform:scale(1.1)}
+.brand-avatar{transition:transform .2s ease}
 nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
 nav a{display:block;padding:.4rem .8rem;border-radius:999px;text-decoration:none;color:var(--ink);font-weight:500}
 nav a:hover{background:var(--surface)}
@@ -50,7 +54,12 @@ section h2{margin:0;font-size:1.6rem;line-height:1.2;position:sticky;top:90px;al
 .btn{display:inline-block;background:var(--accent);color:var(--on-accent);padding:.8rem 1.5rem;border-radius:var(--radius);font-weight:700;text-decoration:none;border:0}
 .btn:hover{filter:brightness(1.1)}
 .hero figure{margin:0;justify-self:center;max-width:380px;width:100%}
-.hero img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--radius);box-shadow:14px 14px 0 var(--mark)}
+.profile-image-button{display:block;width:100%;padding:0;border:0;background:transparent;cursor:zoom-in}
+.hero img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--radius);box-shadow:14px 14px 0 var(--mark);transition:transform .2s ease,box-shadow .2s ease}
+.profile-image-button:hover img{transform:scale(1.03);box-shadow:18px 18px 0 var(--mark)}
+.profile-dialog{width:min(72vw,420px,72vh);max-width:none;max-height:none;padding:0;overflow:visible;border:0;background:transparent;color:var(--ink)}
+.profile-dialog::backdrop{background:rgba(0,0,0,.18);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.profile-dialog img{width:100%;aspect-ratio:1;margin:0 auto;object-fit:cover;border:4px solid var(--mark);border-radius:50%}
 
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem}
 .card h3{margin:0 0 .5rem;font-size:1.15rem}
@@ -99,4 +108,4 @@ section h2{margin:0;font-size:1.6rem;line-height:1.2;position:sticky;top:90px;al
   nav.open{display:block}
   nav ul{flex-direction:column}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.spinner{animation-duration:3s}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.spinner{animation-duration:3s}.hero img,.brand-avatar{transition:none}.profile-image-button:hover img{transform:none}.brand-avatar-button:hover .brand-avatar{transform:none}}

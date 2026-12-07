@@ -52,8 +52,12 @@ function renderPortfolio(data) {
   document.title = `${p.fullName} | Portfolio`;
   $('meta[name="description"]').setAttribute("content", `${p.fullName}, ${p.title}. ${p.tagline}`);
   $("#brand").replaceChildren(
-    el("img", { class: "brand-avatar", src: p.profileImage, alt: "", width: "38", height: "38" }),
-    el("span", { text: p.fullName })
+    el("button", {
+      class: "brand-avatar-button",
+      type: "button",
+      "aria-label": "View profile picture"
+    }, el("img", { class: "brand-avatar", src: p.profileImage, alt: "", width: "38", height: "38" })),
+    el("a", { class: "brand-name", href: "#home", text: p.fullName })
   );
 
   $("#home").replaceChildren(
@@ -63,7 +67,11 @@ function renderPortfolio(data) {
       el("p", { class: "tagline", text: p.tagline }),
       el("a", { class: "btn", href: p.ctaLink, text: p.ctaText })
     ),
-    el("figure", {}, el("img", { src: p.profileImage, alt: p.profileAlt, width: "380", height: "380" }))
+    el("figure", {}, el("button", {
+      class: "profile-image-button",
+      type: "button",
+      "aria-label": "View profile picture"
+    }, el("img", { src: p.profileImage, alt: p.profileAlt, width: "380", height: "380" })))
   );
 
   const a = p.about;
@@ -181,7 +189,22 @@ function initFeatures() {
   }, { rootMargin: "-40% 0px -55% 0px" });
   document.querySelectorAll("main section").forEach(s => observer.observe(s));
 
-  // 5. Dark / light theme (remembered when storage is available)
+  // 5. Profile picture preview
+  const profileDialog = $("#profileDialog");
+  const profileDialogImage = $("#profileDialogImage");
+  document.querySelectorAll(".profile-image-button, .brand-avatar-button").forEach(button => {
+    button.addEventListener("click", () => {
+      const image = $("img", button);
+      profileDialogImage.src = image.src;
+      profileDialogImage.alt = image.alt || "Profile picture";
+      profileDialog.showModal();
+    });
+  });
+  profileDialog.addEventListener("click", e => {
+    if (e.target === profileDialog) profileDialog.close();
+  });
+
+  // 6. Dark / light theme (remembered when storage is available)
   const themeBtn = $("#themeBtn"), root = document.documentElement;
   const applyTheme = theme => {
     root.dataset.theme = theme;
